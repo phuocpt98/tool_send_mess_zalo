@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';" />
+    <title>Zalo Bulk Sender</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="form-pane">
+      <header class="app-header">
+        <h1>Zalo Bulk Sender</h1>
+        <p class="subtitle">Gửi phiếu thu hàng loạt qua Zalo</p>
+      </header>
+
+      <section class="section">
+        <button id="btn-pick-folder" class="btn btn-primary">Chọn folder .xlsx</button>
+        <p id="folder-path" class="muted">Chưa chọn folder</p>
+      </section>
+
+      <section class="section">
+        <label for="caption">Caption gửi kèm</label>
+        <textarea id="caption" rows="3">chào phụ huynh mình gửi phiếu thu kỳ này.</textarea>
+      </section>
+
+      <section class="section recipients-section">
+        <div class="section-head">
+          <strong>Danh sách người nhận</strong>
+          <span id="recipient-count" class="muted">0/0</span>
+        </div>
+        <div id="recipient-table-wrap" class="table-wrap">
+          <div class="placeholder">Bảng danh sách sẽ hiện ở đây sau khi chọn folder.</div>
+        </div>
+        <details id="invalid-wrap" class="invalid-wrap" hidden>
+          <summary>File bị bỏ qua (<span id="invalid-count">0</span>)</summary>
+          <ul id="invalid-list"></ul>
+        </details>
+      </section>
+
+      <section class="section actions">
+        <button id="btn-send" class="btn btn-primary" disabled>Gửi</button>
+        <button id="btn-stop" class="btn btn-secondary" disabled>Dừng</button>
+        <button id="btn-export" class="btn btn-ghost" disabled>Xuất CSV</button>
+      </section>
+
+      <section class="section dev-section">
+        <details>
+          <summary class="muted">Công cụ dev (test 1 file)</summary>
+          <div class="dev-actions">
+            <button id="btn-test-send" class="btn btn-ghost" disabled>Gửi thử file đầu tiên</button>
+            <button id="btn-reload-selectors" class="btn btn-ghost">Reload selectors</button>
+            <button id="btn-zalo-devtools" class="btn btn-ghost">Mở DevTools Zalo</button>
+          </div>
+        </details>
+      </section>
+
+      <footer class="app-footer">
+        <span id="status-line" class="muted">Sẵn sàng</span>
+      </footer>
+    </aside>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

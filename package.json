@@ -1,0 +1,25 @@
+{
+  "name": "zalo-bulk-sender",
+  "version": "1.0.0",
+  "description": "Portable desktop app to send Zalo fee slips in bulk",
+  "main": "dist/main/main.js",
+  "author": "phuoc",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "clean": "rm -rf dist release",
+    "build:tsc": "tsc -p tsconfig.json",
+    "copy:assets": "mkdir -p dist/renderer && cp src/renderer/index.html dist/renderer/ && cp src/renderer/styles.css dist/renderer/",
+    "build": "npm run clean && npm run build:tsc && npm run copy:assets",
+    "dev": "npm run build && electron dist/main/main.js",
+    "pack:mac": "npm run build && electron-builder --mac",
+    "pack:win": "npm run build && electron-builder --win",
+    "pack:all": "npm run build && electron-builder -mw"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "electron": "^32.0.0",
+    "electron-builder": "^25.0.0",
+    "typescript": "^5.6.0"
+  }
+}

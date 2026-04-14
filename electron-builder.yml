@@ -1,0 +1,39 @@
+appId: com.phuoc.zalobulksender
+productName: ZaloBulkSender
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - config/**/*
+  - package.json
+
+asar: true
+asarUnpack:
+  - config/**/*
+
+win:
+  target:
+    - target: portable
+      arch:
+        - x64
+  artifactName: ${productName}-${version}-portable.exe
+
+portable:
+  artifactName: ${productName}-${version}-portable.exe
+  unpackDirName: ZaloBulkSender
+
+mac:
+  target:
+    - target: dmg
+      arch:
+        - arm64
+        - x64
+    - target: zip
+      arch:
+        - arm64
+        - x64
+  category: public.app-category.productivity
+  hardenedRuntime: false

@@ -1,0 +1,12 @@
+{
+  "_note": "Selectors for Zalo Web (chat.zalo.me). Update here if Zalo changes UI, no rebuild needed.",
+  "searchInput": "#contact-search-input, input.input-search-input, input[placeholder*='Tìm'], input[placeholder*='Search']",
+  "searchResultItem": ".conv-item, [data-id], .contact-item",
+  "searchResultPhoneAttr": "data-id",
+  "composerInput": "#richInput, div[contenteditable='true'][role='textbox'], div.inputarea[contenteditable='true']",
+  "attachButton": "#btnAttachment, button[title*='Đính kèm'], button[aria-label*='Attach'], [data-translate-title='STR_TOOLTIP_ATTACH_FILE']",
+  "fileInput": "input[type='file']",
+  "sendButton": "#btnSendMessage, button[title*='Gửi'], button[aria-label*='Send'], .btn-send-message",
+  "messageContainer": ".conv-scroll-item, .chat-body, #conversation-container",
+  "lastMessageAttachment": ".msg-item:last-child .msg-file, .chat-item:last-child [class*='file'], [class*='FileMessage']:last-child"
+}

@@ -1,0 +1,29 @@
+node_modules/
+dist/
+release/
+data/
+logs/
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Personal test data (real phone numbers / xlsx samples)
+t2/
+*.xlsx
+
+# Screenshots / debug captures
+*.png
+*.jpg
+*.jpeg
+Ảnh màn hình*
+
+# Local env / secrets
+.env
+.env.*
+*.local
+
+# Build artefacts that electron-builder generates outside release/
+win-unpacked/
+mac/
+mac-arm64/
